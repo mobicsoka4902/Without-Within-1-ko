@@ -40,7 +40,7 @@ translate korean start_1354e390:
 translate korean start_cd1617f1:
 
     # "\"Vinty, how does it feel to have won another Calligrapher of the Year award?\" a reporter asked me. Before I could answer, another dozen people shouted over each other, hoping for my attention."
-    "\"빈티 씨, 올해의 서예가상을 또 수상하신 소감이 어떠신가요?\" 한 기자가 물었다. 내가 대답하기도 전에 수십 명이 내 관심을 끌려고 서로 목청을 높였다."
+    "\"빈티 씨, 올해의 서예가상을 또 수상하신 소감이 어떠신가요?\" 한 기자가 물었다. 내가 대답하기도 전에 또 열댓 명이 내 관심을 끌려고 서로 목청을 높였다."
 
 # game/script.rpy:561
 translate korean start_3e81284a:
